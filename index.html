@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CAMPUS CANTEEN ORDERING SYSTEM</title>
+  <link rel="stylesheet" href="style.css">
+  </link>
+</head>
+<body>
+  <header id="home">
+    <h1>campus canteen ordering system</h1>
+    <nav aria-label="main navigation">
+      <ul>
+        <li><a href="#home">home</a></li>
+        <li><a href="#variables-scope">javascript variables</a></li>
+        <li><a href="#functions">javascript functions</a></li>
+        <li><a href="#events">events</a></li>
+        <li><a href="#event-triggers">javascript event triggers</a></li>
+        <li><a href="#popup-boxes">javascript popup boxes</a></li>
+        <li><a href="#menu-cart">shopping </a></li>
+      </ul>
+    </nav>
+  </header>
+<main>
+  <section id="home-info">
+  <h2>1.home</h2>
+  <p>
+    explore core js concepts in dedicated sections below, 
+    then test them inside the campus canteen ordering system
+  </p>
+    <button type="button">click me</button>
+    <div id="status-banner"> Guest| cart items: 0| status:Ready</div>
+    </section>
+
+  <section id="variables-scope">
+    <h2>2.variavles-scope</h2>
+    <p>compare var,let,and const across global ,function,block,and lexical scopes in javascript</p>
+    <button type="button" id="explorescopeBtn">explore variable scope</button>
+    <div id="scopeOutput"></div>
+  </section>
+
+  <section id="functions">
+    <h2>3.functions</h2>
+    <p>test function decalrations expressions,arrow functions,default parameters,and rest parameters with live canteen calculations</p>
+    <div class="button-group">
+      <button type="button" id="declarationbtn">functions declarations</button>
+      <button type="button" id="expressionbtn">functions expressions</button>
+      <button type="button" id="arrowbtn">arrow functions</button>
+      <button type="button" id="defaultrest">default &amp; rest params</button>
+      <div id=""functionsoutput"></div>
+    </div>
+  </section>
+
+  <section id="events">
+  <h2>4.events</h2>
+  <p>events are actions or ccurrences detected by the browser,such as mouse,clicks,keyboard input,form,form submission and changes in html elements</p>
+  <button tpye="button" id="mouseclickbtn">mouse click</button>
+  <label for="keyboardinput">keyboard input:</label>
+  <input type="text" id="keyboardinput" placceholder="type item name">
+  <form id="canteeneventform">
+  <label for="studentnameinput">student name:</label>
+  <button type="submit">submit</button>
+  </form>
+  <div id="eventOutput"></div>
+ </section>
+ 
+  <section id="event-triggers">
+    <h2>5.event-triggers</h2>
+    <p>trigger events via user clicks,inline handlers, or programmatic JS calls.</p>
+    <button type="button" id="triggereventbtn">trigger event demo</button>
+    <div id="triggeroutput"></div>
+  </section>
+
+  <section id="popup-boxes">
+  <h2>6. JavaScript Popup Boxes</h2>
+  <p>Test alert, confirm, and prompt dialogs for canteen order confirmation.</p>
+  <button type="button" id="popupDemoBtn">Open Popup Demo</button>
+  <div id="popupOutput"></div>
+</section>
+
+<section id="menu-cart">
+  <h2>7. Shopping &amp; Campus Canteen Menu</h2>
+  <p>Add items to your cart, adjust quantities, and review your bill before placing an order.</p>
+
+  <div class="menu-grid">
+    <div class="food-card" data-name="Veg Fried Rice" data-price="80">
+      <h3>Veg Fried Rice</h3>
+      <p>&#8377;80</p>
+      <button type="button" class="add-to-cart-btn">Add to Cart</button>
+    </div>
+
+    <div class="food-card" data-name="Chicken Biryani" data-price="150">
+      <h3>Chicken Biryani</h3>
+      <p>&#8377;150</p>
+      <button type="button" class="add-to-cart-btn">Add to Cart</button>
+    </div>
+
+    <div class="food-card" data-name="Masala Dosa" data-price="60">
+      <h3>Masala Dosa</h3>
+      <p>&#8377;60</p>
+      <button type="button" class="add-to-cart-btn">Add to Cart</button>
+    </div>
+
+    <div class="food-card" data-name="Sandwich" data-price="50">
+      <h3>Sandwich</h3>
+      <p>&#8377;50</p>
+      <button type="button" class="add-to-cart-btn">Add to Cart</button>
+    </div>
+
+    <div class="food-card" data-name="Fresh Juice" data-price="40">
+      <h3>Fresh Juice</h3>
+      <p>&#8377;40</p>
+      <button type="button" class="add-to-cart-btn">Add to Cart</button>
+    </div>
+  </div>
+
+  <div id="cart-panel">
+    <h3>Your Cart</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Price</th>
+          <th>Qty</th>
+          <th>Subtotal</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="cartBody"></tbody>
+    </table>
+    <div id="billSummary">Subtotal: &#8377;0 | GST (5%): &#8377;0.00 | Total: &#8377;0.00</div>
+    <button type="button" id="placeOrderBtn">Place Order</button>
+    <div id="orderOutput"></div>
+  </div>
+</section>
+
+</main>
+</body>
+</html>

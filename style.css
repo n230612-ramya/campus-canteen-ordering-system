@@ -1,0 +1,156 @@
+body{
+  margin:0;
+  font-family: Arail,sans-serif;
+  background:#e8e2d8;
+  color:#1c1917;
+  line-height:1.5;
+
+}
+
+header{
+  background: color #141414;
+  color: black;
+  padding: 12px 20px;
+  border-bottom:3px solid black;
+
+}
+
+nav ul{
+  list-style:none;
+  margin:0;
+  padding:0;
+  display:flex;
+  flex-wrap:wrap;
+  gap: 16px;
+
+}
+
+nav a{
+  color:black;
+  text_decoration:none;
+  font-weight:bold;
+
+}
+
+nav a:hover{
+  color:#f59e42;
+}
+
+main{
+  max-width:960px;
+  margin:24px auto;
+  padding:0 16px 40px;
+}
+
+section{
+  background-color:#ffffff;
+  border:1px solid #d6cec2;
+  border-radius:8px;
+  padding :20px;
+  margin-bottom:20px;
+}
+
+section h2{
+  margin-top:0;
+  color:#d95f18;
+}
+
+button,
+input[type="button"],
+input[type="submit"] {
+  background-color: #d95f18;
+  color:#ffffff;
+  color: none;
+  border-radius:5px;
+  padding :9px 16px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+button:hover,
+input[type="button"]:hover,
+input[type="submit"]:hover {
+  background-color: #1c1917;
+  color: #fff8ee;
+}
+
+input[type="text"] {
+  padding: 8px 10px;
+  border: 1px solid #c9b9a6;
+  border-radius: 5px;
+  background-color: #fffdf9;
+  color: #121212;
+  margin: 6px 8px 10px 0;
+}
+
+input[type="text"]::placeholder {
+  color: #78716c;
+}
+
+#status-banner,
+#scopeOutput,
+#functionOutput,
+#eventsOutput,
+#triggerOutput,
+#popupOutput,
+#billSummary,
+#orderOutput {
+  margin-top: 12px;
+  padding: 12px;
+  background-color: #fff8ee;
+  border-left: 4px solid #1c1917;
+  white-space: pre-line;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 14px;
+  margin: 16px 0;
+}
+
+.food-card {
+  background-color: #fff8ee;
+  border: 1px solid #dfd3c3;
+  border-radius: 8px;
+  padding: 14px;
+}
+
+.food-card h3 {
+  margin: 0 0 6px;
+  color: black;
+}
+
+#cart-panel {
+  margin-top: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 12px;
+  background-color: white;
+}
+
+table th,
+table td {
+  border: 1px solid #d6cec2;
+  padding: 8px;
+  text-align: left;
+}
+
+table th {
+  background-color: #2b2420;
+  color: white;
+}
+
+#placeOrderBtn {
+  background-color: #141414;
+  color: white;
+  border: 1px solid orange;
+}
+
+#placeOrderBtn:hover {
+  background-color: orange;
+  color: white;
+}
